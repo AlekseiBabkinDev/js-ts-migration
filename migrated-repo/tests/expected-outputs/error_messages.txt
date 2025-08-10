@@ -1,0 +1,4 @@
+File not found: {"error": "File 'missing.txt' not found"}
+No arguments: {"error": "Usage: text_stats <filename>"}
+Permission denied: {"error": "Cannot read 'protected.txt' - permission denied"}
+Binary file: {"error": "File appears to be binary"}

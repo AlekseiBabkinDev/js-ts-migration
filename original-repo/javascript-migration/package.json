@@ -1,0 +1,59 @@
+{
+  "name": "text-file-stats",
+  "version": "1.0.0",
+  "description": "A command-line tool that analyzes text files and outputs statistical information in JSON format",
+  "main": "src/main.js",
+  "bin": {
+    "text-stats": "src/main.js"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "jest",
+    "test:unit": "jest tests/fileStats.test.js",
+    "test:integration": "jest tests/main.test.js",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "echo 'No linter configured - using Node.js built-in syntax checking'",
+    "dev": "node src/main.js"
+  },
+  "keywords": [
+    "text-analysis",
+    "file-statistics",
+    "cli-tool",
+    "word-count",
+    "line-count",
+    "character-count",
+    "migration-training"
+  ],
+  "author": "Migration Training Project",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "files": [
+    "src/",
+    "tests/",
+    "README.md",
+    "package.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "text-file-stats-migration"
+  },
+  "bugs": {
+    "url": "text-file-stats-migration/issues"
+  },
+  "homepage": "text-file-stats-migration#readme",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "src/**/*.js"
+    ],
+    "testMatch": [
+      "**/tests/**/*.test.js"
+    ]
+  }
+}

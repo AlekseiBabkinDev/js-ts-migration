@@ -1,0 +1,14 @@
+{
+  "filename": "unicode.txt",
+  "lines": 3,
+  "words": 16,
+  "characters": 94,
+  "characters_no_whitespace": 79,
+  "average_words_per_line": 5.333333333333333,
+  "reading_time_minutes": 0.08,
+  "longest_line_length": 40,
+  "shortest_line_length": 20,
+  "paragraphs": 1,
+  "punctuation_density": 5.319148936170213,
+  "likely_code": 0
+}

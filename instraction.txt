@@ -1,0 +1,127 @@
+Instructions
+JavaScript-TypeScript Migration test task
+🎯Migration: Goal
+Migrate the code and all tests from Javascript to Typescript, preserving the functionality, project logic, and test coverage.
+Migration: Result format
+We are expecting a result as an archive (.zip, .7z, *.tar) with following structure: bash /workdir ├── /original-repo # Source code └── /migrated-repo # Target code (initially empty, will be prepared) └── /tests # All tests of the migrated repo should be there.
+
+🔩Requirements
+📝Test Structure
+Maintain identical test structure to the original.
+Place tests in the same folders as the original.
+Preserve test grouping (unit, integration, e2e).
+⏩JavaScript to TypeScript Criteria
+ Identify all functions being tested and extract their signatures.
+ Convert JavaScript function parameters to TypeScript with appropriate types.
+ Create interfaces for all test objects and data structures.
+ Ensure nested object structures have complete type definitions.
+ Create union types for values that can be multiple types.
+ Implement mocks for all test functions.
+✉️Deliverables
+All tests migrated to TypeScript.
+Type definitions for test utilities and fixtures.
+Typed mock implementations.
+Test coverage report showing parity with the original.
+▶️Evaluation Criteria
+ All tests successfully migrated and passing.
+ Zero use of any type (including mocks and assertions).
+ Test coverage equals original.
+ All test data properly typed.
+ Mock objects implement proper interfaces.
+ Custom matchers/assertions have type definitions.
+ Async tests properly handle Promise types.
+ Error assertions are type-safe.
+ No TypeScript errors in test files.
+ Test helpers and utilities are typed.
+Code Migration
+🎯Objective
+Convert JavaScript implementation to TypeScript while improving type safety and maintaining identical functionality.
+
+🔩Requirements
+Migration Strategy
+Step-by-step approach:
+
+Replace mock implementations.
+Ensure implementation satisfies all test expectations.
+Ensure all code paths return the correct types.
+Handle all edge cases that tests expect.
+Run tests after implementing each module.
+Ensure all test scenarios pass without modifying the tests.
+✉️Deliverables
+Complete TypeScript implementation in /migrated_repo.
+All type definition files (.d.ts or interfaces).
+Updated configuration files with types.
+▶️Evaluation Criteria
+Code Quality Metrics
+
+ Zero use of any type.
+ Zero use of @ts-ignore or @ts-nocheck.
+ All TypeScript strict mode checks pass.
+ No TypeScript compilation errors.
+ ESLint passes with no errors or warnings.
+ There should be an migrated-repo-template folder (See the last 2 sections of this doc)
+ ESLint passes with no errors or warnings.
+Type Safety Standards
+
+ All functions have explicit return type annotations.
+ All function parameters are properly typed.
+ No implicit any types.
+ All object shapes defined with interfaces or types.
+ Proper use of generics where applicable.
+ Union types used instead of overloading where appropriate.
+ Type guards implemented for runtime type checking.
+ const assertions used for literal types where needed.
+Modern TypeScript Patterns
+
+ Optional chaining (?.) used appropriately.
+-  Nullish coalescing (??) replaces || for falsy checks.
+
+ Template literal types for string patterns.
+ Readonly modifiers for immutable data.
+ as const assertions for configuration objects.
+ Proper use of unknown vs any.
+ Discriminated unions for state management.
+ Mapped types for transformations.
+Code Organization
+
+ Types organized in dedicated files/folders.
+ Shared types in types/ directory.
+ No circular dependencies.
+ Clear separation of concerns.
+ Consistent file naming (.ts extensions).
+Error Handling
+
+ Custom error classes reflecting the project error handling approach and use TS type system.
+ Error handling preserves type safety.
+ No unhandled promise rejections.
+ Consistent error patterns across codebase.
+Testing Integration
+
+ All migrated tests pass.
+ Test coverage maintained or improved.
+ No type errors in test files.
+ Mocks properly typed.
+🏆Success Criteria Summary
+The migration is considered successful when:
+
+✅ All tests pass with 100% type coverage.
+✅ Zero any usage (documented exceptions only).
+✅ TypeScript strict mode enabled and passing.
+✅ No runtime type errors.
+✅ Code follows TypeScript best practices.
+Migration: migrated-repo-template creation
+Copy migrated-repo
+Rename it
+Save the files with the dependencies including. Delete all other files.
+In these files save this dependencies code. If there are some other code in it - delete it and stub it with Hello world
+Write main.ts hello world stub
+Do the same with test:
+Save the files with dependencies including. Delete all other files.
+In these files save this dependencies code. If there are some other code in it - delete it and stub it with Hello world
+Write test_hellots hello world stub
+Migration: Post a result
+In your workdir execute:
+
+git add .
+git commit -m \"Migration for <task-name>\"
+git push

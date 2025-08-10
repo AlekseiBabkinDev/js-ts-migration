@@ -1,0 +1,935 @@
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.
+This is a sample text file for testing.
+It contains multiple lines with various words.
+Some lines are longer than others.
+This helps test word and character counting.
+End of sample file.

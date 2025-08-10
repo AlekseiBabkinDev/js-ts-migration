@@ -1,0 +1,14 @@
+{
+  "filename": "oneline.txt",
+  "lines": 1,
+  "words": 5,
+  "characters": 37,
+  "characters_no_whitespace": 33,
+  "average_words_per_line": 5,
+  "reading_time_minutes": 0.025,
+  "longest_line_length": 37,
+  "shortest_line_length": 37,
+  "paragraphs": 1,
+  "punctuation_density": 0,
+  "likely_code": 0
+}

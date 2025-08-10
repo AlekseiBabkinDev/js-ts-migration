@@ -1,0 +1,53 @@
+{
+  "name": "text-file-stats",
+  "version": "1.0.0",
+  "description": "A command-line tool that analyzes text files and outputs statistical information in JSON format",
+  "main": "src/main.ts",
+  "bin": {
+    "text-stats": "src/main.ts"
+  },
+  "scripts": {
+    "start": "node src/main.ts",
+    "test": "jest",
+    "test:unit": "jest tests/fileStats.test.ts",
+    "test:integration": "jest tests/main.test.ts",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "echo 'No linter configured - using Node.js built-in syntax checking'",
+    "dev": "node src/main.ts"
+  },
+  "keywords": [
+    "text-analysis",
+    "file-statistics",
+    "cli-tool",
+    "word-count",
+    "line-count",
+    "character-count",
+    "migration-training"
+  ],
+  "author": "Migration Training Project",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "files": [
+    "src/",
+    "tests/",
+    "README.md",
+    "package.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "text-file-stats-migration"
+  },
+  "bugs": {
+    "url": "text-file-stats-migration/issues"
+  },
+  "homepage": "text-file-stats-migration#readme",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.4.1",
+    "typescript": "^5.9.2"
+  }
+}

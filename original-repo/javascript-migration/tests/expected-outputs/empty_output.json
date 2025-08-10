@@ -1,0 +1,14 @@
+{
+  "filename": "empty.txt",
+  "lines": 0,
+  "words": 0,
+  "characters": 0,
+  "characters_no_whitespace": 0,
+  "average_words_per_line": 0,
+  "reading_time_minutes": 0,
+  "longest_line_length": 0,
+  "shortest_line_length": 0,
+  "paragraphs": 0,
+  "punctuation_density": 0,
+  "likely_code": 0
+}

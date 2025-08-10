@@ -1,0 +1,14 @@
+{
+  "filename": "code-sample.txt",
+  "lines": 11,
+  "words": 40,
+  "characters": 251,
+  "characters_no_whitespace": 187,
+  "average_words_per_line": 3.6363636363636362,
+  "reading_time_minutes": 0.2,
+  "longest_line_length": 46,
+  "shortest_line_length": 0,
+  "paragraphs": 2,
+  "punctuation_density": 17.928286852589643,
+  "likely_code": 1
+}

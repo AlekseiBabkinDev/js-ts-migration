@@ -1,0 +1,14 @@
+{
+  "filename": "large.txt",
+  "lines": 935,
+  "words": 5984,
+  "characters": 34968,
+  "characters_no_whitespace": 28985,
+  "average_words_per_line": 6.4,
+  "reading_time_minutes": 29.92,
+  "longest_line_length": 46,
+  "shortest_line_length": 19,
+  "paragraphs": 1,
+  "punctuation_density": 2.673870667762789,
+  "likely_code": 0
+}

@@ -1,0 +1,14 @@
+{
+  "filename": "sample.txt",
+  "lines": 5,
+  "words": 32,
+  "characters": 186,
+  "characters_no_whitespace": 155,
+  "average_words_per_line": 6.4,
+  "reading_time_minutes": 0.16,
+  "longest_line_length": 46,
+  "shortest_line_length": 19,
+  "paragraphs": 1,
+  "punctuation_density": 2.6881720430107525,
+  "likely_code": 0
+}
